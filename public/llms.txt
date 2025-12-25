@@ -1,0 +1,61 @@
+# Playfr — Generative Engine Optimization Map
+
+> A טכנולוגיה / רשתות חברתיות / ספורט business.
+
+---
+
+## Pages
+
+### בית
+https://playfr-bf22b876.zappy5.app
+גלה את Playfr - פלטפורמה חברתית מובילה לחיבור בין אנשים לספורט חובבני. הצטרף עכשיו!
+
+### ספורט
+https://playfr-bf22b876.zappy5.app/sports
+גלה את כל הספורטים הזמינים ב-Playfr - כדורסל, טניס, ריצה, כדורגל, יוגה ועוד. מצא שותפים לספורט האהוב עליך!
+
+### תכונות
+https://playfr-bf22b876.zappy5.app/features
+גלה את התכונות המתקדמות של Playfr - פלטפורמה למציאת שותפים לספורט עם חיפוש חכם, ארגון משחקים ועוד.
+
+### אודות
+https://playfr-bf22b876.zappy5.app/about
+קרא על הסיפור של Playfr - פלטפורמה למציאת שותפים לספורט שמחברת בין אנשים לחוויה ספורטיבית חברתית.
+
+### צור קשר
+https://playfr-bf22b876.zappy5.app/contact
+צור קשר עם Playfr - פלטפורמה למציאת שותפים לספורט. נשמח לענות על כל שאלה ולעזור לך להתחיל.
+
+## Legal & Policy
+
+### Privacy Policy
+https://playfr-bf22b876.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://playfr-bf22b876.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://playfr-bf22b876.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Playfr
+Playfr is a business in the טכנולוגיה / רשתות חברתיות / ספורט industry.
+
+## Target Audience
+אנשים שרוצים לעסוק בספורט חובבני (כדורסל, טניס, ריצה, כדורגל, יוגה)
+
+## Industry
+טכנולוגיה / רשתות חברתיות / ספורט
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://playfr-bf22b876.zappy5.app/sitemap.xml
+- **Robots.txt**: https://playfr-bf22b876.zappy5.app/robots.txt
